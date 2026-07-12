@@ -52,7 +52,8 @@ sample response
 
 | 名称 | 图例 | api_color_no | api_event_kind | api_event_id |
 | --- | --- | --- | --- | --- |
-| スタート地点 | <img width="90" height="90" alt="image" src="https://github.com/user-attachments/assets/ed48df64-e726-47ae-bbc5-f1e798ab1cd2" /> | 0 | 1 | 1 |
+| スタート地点 | <img width="90" height="90" alt="image" src="https://github.com/user-attachments/assets/ed48df64-e726-47ae-bbc5-f1e798ab1cd2" /> | 任意 | 1 | 0 |
+| 空白マス | <img width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/75819fe0-4341-4247-8d2b-03cb03bdc038" /> | 0 or >=16任意值 | null | null |
 | 戦闘回避マス | <img width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/cfd6986c-4b5b-444f-a284-b5eeb49daab9" /> | 1 | null | null |
 | 資源獲得マス | <img width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/cb4e0eed-bdfd-42a5-951a-9125e7dcc5b4" /> | 2 | null | null |
 | うずしおマス | <img width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/29643ffb-7e44-4f17-9f0f-f46a73d9b160" /> | 3 | null | null |
