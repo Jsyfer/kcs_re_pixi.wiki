@@ -50,36 +50,12 @@ sample response
 
 ### `api_color_no` 核心数值对应表
 
-* **`2`：绿色（资源点 / 扬陆点 / 航空侦察点）**
-* **事件**：获得各种资源（油弹钢铝、开发资材等）、或者是输送部队（TP）的扬陆点，以及触发航空侦察。
-
-
-* **`3`：蓝色（漩涡点 / 惩罚点）**
-* **事件**：舰队踩中漩涡，会损失一定比例的燃料（油）或弹药。
-
-
-* **`4`：红色（常规战斗点）**
-* **事件**：最常见的普通水面战斗点、昼夜战点、或者是夜战交战点。
-
-
-* **`5`：深红色/带骷髅（Boss 战斗点）**
-* **事件**：该海域的最终核心头目（Boss）战点。
-
-
-* **`6`：无色/浅蓝色（非战斗分支点 / 阵型选择跳过点）**
-* **事件**：纯粹的路线选择分歧点，或者是能流转到下一个点的安全点，不发生战斗或资源获取。
-
-
-* **`7`：空袭战斗点**
-* **事件**：敌方深海基地或航空队对我方舰队进行的基地航空空袭战、或单纯的防空压力点（不发生常规炮击战）。
-
-
-* **`8`：长距离空袭战点**
-* **事件**：通常表现为特定活动图里的连续遭遇空袭事件。
-
-
-* **`10`：联合舰队对地 / 潜艇袭击等特殊战（依据版本微调）**
-* **事件**：在部分特殊机制（如夜转昼、特殊潜艇隐蔽点、夜战突入点）中可能呈现不同的视觉或判定逻辑。
+| 名称 | 图例 | api_color_no | api_event_kind | api_event_id |
+| --- | --- | --- | --- | --- |
+| スタート地点 | <img width="90" height="90" alt="image" src="https://github.com/user-attachments/assets/ed48df64-e726-47ae-bbc5-f1e798ab1cd2" /> | 0 | 1 | 1 |
+| 資源獲得マス | <img width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/cb4e0eed-bdfd-42a5-951a-9125e7dcc5b4" /> | 2 | null | null |
+| 通常戦闘マス | <img width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/226240bc-dbc5-47a7-aa0e-bb00f3371a09" /> | 4 | null | null |
+| ボスマス | <img width="58" height="61" alt="image" src="https://github.com/user-attachments/assets/ba92c158-2f68-4e43-bf85-80cdbc7964f5" /> | 5 | null | null |
 
 在 `api_req_map/start` 或 `next` 的返回数据中，`api_event_kind`（事件种类）是与 `api_event_id`（事件ID）**组合使用**的。
 
