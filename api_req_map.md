@@ -53,9 +53,21 @@ sample response
 | 名称 | 图例 | api_color_no | api_event_kind | api_event_id |
 | --- | --- | --- | --- | --- |
 | スタート地点 | <img width="90" height="90" alt="image" src="https://github.com/user-attachments/assets/ed48df64-e726-47ae-bbc5-f1e798ab1cd2" /> | 0 | 1 | 1 |
+| 戦闘回避マス | <img width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/cfd6986c-4b5b-444f-a284-b5eeb49daab9" /> | 1 | null | null |
 | 資源獲得マス | <img width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/cb4e0eed-bdfd-42a5-951a-9125e7dcc5b4" /> | 2 | null | null |
+| うずしおマス | <img width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/29643ffb-7e44-4f17-9f0f-f46a73d9b160" /> | 3 | null | null |
 | 通常戦闘マス | <img width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/226240bc-dbc5-47a7-aa0e-bb00f3371a09" /> | 4 | null | null |
 | ボスマス | <img width="58" height="61" alt="image" src="https://github.com/user-attachments/assets/ba92c158-2f68-4e43-bf85-80cdbc7964f5" /> | 5 | null | null |
+| 資源獲得マス | <img width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/cb4e0eed-bdfd-42a5-951a-9125e7dcc5b4" /> | 6 | null | null |
+| 航空戦マス | <img width="80" height="53" alt="image" src="https://github.com/user-attachments/assets/bd80b6d3-b751-487d-80fa-aa746227dfbd" /> | 7 | null | null |
+| 港湾マス | <img width="65" height="67" alt="image" src="https://github.com/user-attachments/assets/4e6035f3-9093-46c5-831c-f938fce2d218" /> | 8 | null | null |
+| 航空偵察マス | <img width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/10936469-733c-4e01-8a88-1b921aea8498" /> | 9 | null | null |
+| 空襲戦マス | <img width="76" height="44" alt="image" src="https://github.com/user-attachments/assets/e0486986-cace-4b2d-95b9-faf892583aae" /> | 10 | null | null |
+| 開幕夜戦マス | <img width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/4fd05272-f4e4-48d5-a612-23b1d7632d13" /> | 11 | null | null |
+| 払暁戦マス | <img width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/2bf95b03-92a7-48a3-b1b4-8bce6e2d568a" /> | 12 | null | null |
+| レーダー射撃マス | <img width="52" height="55" alt="image" src="https://github.com/user-attachments/assets/c018b3b1-8787-4d12-b0b2-85bb19993393" /> | 13 | null | null |
+| 戦闘回避マス | <img width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/cfd6986c-4b5b-444f-a284-b5eeb49daab9" /> | 14 | null | null |
+| 対潜空襲戦マス | <img width="62" height="48" alt="image" src="https://github.com/user-attachments/assets/d2eb39f1-abcd-4e1a-bc27-085053c8d555" /> | 15 | null | null |
 
 在 `api_req_map/start` 或 `next` 的返回数据中，`api_event_kind`（事件种类）是与 `api_event_id`（事件ID）**组合使用**的。
 
