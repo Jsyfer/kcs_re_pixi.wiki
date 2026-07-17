@@ -69,6 +69,8 @@ sample response
 | レーダー射撃マス | <img width="52" height="55" alt="image" src="https://github.com/user-attachments/assets/c018b3b1-8787-4d12-b0b2-85bb19993393" /> | 13 | null | null |
 | 戦闘回避マス | <img width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/cfd6986c-4b5b-444f-a284-b5eeb49daab9" /> | 14 | null | null |
 | 対潜空襲戦マス | <img width="62" height="48" alt="image" src="https://github.com/user-attachments/assets/d2eb39f1-abcd-4e1a-bc27-085053c8d555" /> | 15 | null | null |
+> [refer link](https://wikiwiki.jp/kancolle/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E6%B5%B7%E5%9F%9F%E3%83%86%E3%83%B3%E3%83%97%E3%83%AC%E3%83%BC%E3%83%88/%E6%B5%B7%E5%9F%9FMAP%E7%94%A8%E7%B4%A0%E6%9D%90)
+
 
 在 `api_req_map/start` 或 `next` 的返回数据中，`api_event_kind`（事件种类）是与 `api_event_id`（事件ID）**组合使用**的。
 
